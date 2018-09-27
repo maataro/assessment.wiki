@@ -9,4 +9,4 @@ Chrome でしか動作しません。
 [こちら](Results)
 
 **太字**
-_Italic _
+_Italic_
